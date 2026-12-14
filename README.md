@@ -7,7 +7,7 @@
 Open **PowerShell** on each Windows 10 (1703 or newer) / Windows 11 computer and paste:
 
 ```powershell
-irm https://raw.githubusercontent.com/xl337x/DeskView/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/mahdiesta/DeskView/main/install.ps1 | iex
 ```
 
 That's it. It downloads everything, asks one question (*is this the computer whose keyboard and mouse you use?*),
@@ -19,15 +19,15 @@ The two computers find each other on the network by themselves.
 
 ```powershell
 # options: -Role Server|Client, -PairCode CODE, -ServerAddress IP, -VirtualScreens 0-4, -Ref <branch|tag>
-& ([scriptblock]::Create((irm https://raw.githubusercontent.com/xl337x/DeskView/main/install.ps1))) -Role Client -PairCode ABCD2345EFGH
+& ([scriptblock]::Create((irm https://raw.githubusercontent.com/mahdiesta/DeskView/main/install.ps1))) -Role Client -PairCode ABCD2345EFGH
 
 # update: run the same one line again (settings, pairing and extra screens are kept)
 
 # uninstall (removes the app, settings, startup entry, firewall rules and the extra screens it added)
-& ([scriptblock]::Create((irm https://raw.githubusercontent.com/xl337x/DeskView/main/install.ps1))) -Uninstall
+& ([scriptblock]::Create((irm https://raw.githubusercontent.com/mahdiesta/DeskView/main/install.ps1))) -Uninstall
 
 # security software that blocks piped scripts: save the installer and run the file
-iwr https://raw.githubusercontent.com/xl337x/DeskView/main/install.ps1 -OutFile $env:TEMP\dv.ps1; powershell -ExecutionPolicy Bypass -File $env:TEMP\dv.ps1
+iwr https://raw.githubusercontent.com/mahdiesta/DeskView/main/install.ps1 -OutFile $env:TEMP\dv.ps1; powershell -ExecutionPolicy Bypass -File $env:TEMP\dv.ps1
 ```
 
 - One Windows prompt asks for administrator approval once: firewall rules limited to the local network
