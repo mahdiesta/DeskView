@@ -7,7 +7,7 @@ Newest last. Use it to understand intent behind the code ("why is it like this?"
 - Works both ways; **one single download** on any system; clipboard and **drag-and-drop files** work.
 - **Without the classic engine** - DeskView's own keyboard/mouse engine must do everything.
 - Easy to develop (no pre-compile), deeply QA'd **with proof**, many **fallbacks** ("don't assume the best scenario").
-- Commits as xl337x only, never name the classic engine, push everything.
+- Commits as mahdiesta only, never name the classic engine, push everything.
 
 ## Timeline
 1. Use the existing DeskView repo (not a WPF rewrite); critic agents + one judge chose the architecture: run from
