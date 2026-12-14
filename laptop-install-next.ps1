@@ -2,7 +2,7 @@ $out = 'C:\Users\Public\dv-install.txt'
 if ([IO.File]::Exists($out)) { [IO.File]::Delete($out) }
 Set-Content C:\Users\Public\dv-install-run.ps1 @"
 `$ProgressPreference = 'SilentlyContinue'
-iwr https://raw.githubusercontent.com/xl337x/DeskView/next/install.ps1 -OutFile `$env:TEMP\dv-install.ps1 -UseBasicParsing
+iwr https://raw.githubusercontent.com/mahdiesta/DeskView/next/install.ps1 -OutFile `$env:TEMP\dv-install.ps1 -UseBasicParsing
 & powershell -NoProfile -ExecutionPolicy Bypass -File `$env:TEMP\dv-install.ps1 -Ref next -Role Client -PairCode <PAIRCODE> -ServerAddress 10.0.0.10 *> '$out'
 'INSTALL DONE' | Add-Content '$out'
 "@
