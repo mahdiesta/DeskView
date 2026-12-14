@@ -9,7 +9,7 @@ Video capture, encoding and playback use the FFmpeg programs `ffmpeg.exe` and `f
 The installer downloads one pinned Windows build, `ffmpeg-n9.0.2-57-gd838f9f9ae-win64-gpl-shared-9.0.zip`
 (SHA256 `f4e068477787394da18a44b27d3e2cb19e05b21495b836a4fd5a31958b608932`), made by
 https://github.com/BtbN/FFmpeg-Builds and mirrored unchanged as the release asset
-https://github.com/xl337x/DeskView/releases/tag/deps-ffmpeg-9.0. That build is licensed under the GNU GPL v3.
+https://github.com/mahdiesta/DeskView/releases/tag/deps-ffmpeg-9.0. That build is licensed under the GNU GPL v3.
 Its corresponding source code: FFmpeg n9.0.2-57-gd838f9f9ae at https://github.com/FFmpeg/FFmpeg, and the build
 scripts and library versions at https://github.com/BtbN/FFmpeg-Builds. DeskView only starts these programs; it does
 not include or link FFmpeg's code.
