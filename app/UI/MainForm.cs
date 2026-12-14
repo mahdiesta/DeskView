@@ -215,7 +215,7 @@ namespace DeskView.UI
         {
             var c = Theme.Card("More screens on a laptop", "A laptop can get extra virtual screens that Windows treats as real monitors. They show up on the other computer's " +
                 "monitors, so its windows can be dragged across all of them. Run on the laptop (administrator approval once):");
-            var box = new TextBox { ReadOnly = true, Width = 640, Font = new Font("Consolas", 9f), Text = "iwr https://raw.githubusercontent.com/xl337x/DeskView/main/install.ps1 -OutFile $env:TEMP\\deskview-install.ps1; powershell -ExecutionPolicy Bypass -File $env:TEMP\\deskview-install.ps1 -VirtualScreens 2" };
+            var box = new TextBox { ReadOnly = true, Width = 640, Font = new Font("Consolas", 9f), Text = "iwr https://raw.githubusercontent.com/mahdiesta/DeskView/main/install.ps1 -OutFile $env:TEMP\\deskview-install.ps1; powershell -ExecutionPolicy Bypass -File $env:TEMP\\deskview-install.ps1 -VirtualScreens 2" };
             c.Controls.Add(box);
             c.Controls.Add(Theme.Button("Copy command", (o, e) => Theme.CopyText(box.Text)));
             c.Controls.Add(Theme.Hint("Then arrange the new screens in Windows Settings > System > Display (for example to the right of the laptop screen)."));
@@ -430,7 +430,7 @@ namespace DeskView.UI
             var c = Theme.Card("Version");
             c.Controls.Add(Theme.Row("DeskView", Theme.Label(Application.ProductVersion)));
             c.Controls.Add(Theme.Row("Engine", Theme.Label(CoreControl.Installed ? FileVersionInfo.GetVersionInfo(CoreControl.CorePath).ProductVersion + (CoreControl.PortalCapable ? " (DeskView build)" : " (standard)") : "not installed")));
-            c.Controls.Add(Theme.Row("Project", Theme.Label("github.com/xl337x/DeskView")));
+            c.Controls.Add(Theme.Row("Project", Theme.Label("github.com/mahdiesta/DeskView")));
             c.Controls.Add(Theme.Hint("Third-party components and their licenses: THIRD_PARTY_NOTICES.md in the DeskView repository. Video by FFmpeg."));
             page.Controls.Add(c);
             return page;
