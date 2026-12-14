@@ -1,13 +1,13 @@
 <#
   DeskView installer - downloads DeskView from GitHub (one zip) and runs its setup. Paste into PowerShell:
 
-    irm https://raw.githubusercontent.com/xl337x/DeskView/main/install.ps1 | iex
+    irm https://raw.githubusercontent.com/mahdiesta/DeskView/main/install.ps1 | iex
 
   With options (any of -Role Server|Client, -PairCode CODE, -ServerAddress IP, -VirtualScreens N, -Uninstall, -Ref):
-    & ([scriptblock]::Create((irm https://raw.githubusercontent.com/xl337x/DeskView/main/install.ps1))) -Role Client -PairCode CODE
+    & ([scriptblock]::Create((irm https://raw.githubusercontent.com/mahdiesta/DeskView/main/install.ps1))) -Role Client -PairCode CODE
 
   PCs whose security software blocks piped scripts: save it and run the file instead
-    iwr https://raw.githubusercontent.com/xl337x/DeskView/main/install.ps1 -OutFile $env:TEMP\dv.ps1; powershell -ExecutionPolicy Bypass -File $env:TEMP\dv.ps1
+    iwr https://raw.githubusercontent.com/mahdiesta/DeskView/main/install.ps1 -OutFile $env:TEMP\dv.ps1; powershell -ExecutionPolicy Bypass -File $env:TEMP\dv.ps1
 
   -Ref picks a branch or tag (default: main). Developers can run app\DeskView-Setup.ps1 from a checkout instead.
 #>
@@ -19,7 +19,7 @@ param(
     [ValidateSet('Left', 'Right')] [string]$VirtualScreensSide = 'Left',
     [switch]$ClassicEngine,
     [switch]$Uninstall,
-    [string]$Repo = 'xl337x/DeskView',
+    [string]$Repo = 'mahdiesta/DeskView',
     [string]$Ref = 'main'
 )
 $ErrorActionPreference = 'Stop'
