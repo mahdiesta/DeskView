@@ -22,11 +22,11 @@ Start here, then read in this order:
 2. Run `tests\run-all.ps1` - everything must pass before changing anything (Windows 10 1703+, .NET Framework 4.7.2+).
 3. Take the top item of `docs/OPEN-ISSUES.md` ("To verify next") unless the owner asks otherwise.
 4. After a fix: test, live-prove if it touches pictures/input (`tests/live`), record numbers in QA-LOG, the reason in
-   DECISIONS, update OPEN-ISSUES, commit as xl337x, push `next` (laptop installs it) and `main`.
+   DECISIONS, update OPEN-ISSUES, commit as mahdiesta, push `next` (laptop installs it) and `main`.
 5. For bigger changes: run independent critic agents + one judge (as in REVIEWS.md) before calling it done.
 
 ## Rules for working on this repo (non-negotiable, from the owner)
-- Commit as `xl337x <144266550+xl337x@users.noreply.github.com>` only. No AI attribution, no Co-Authored-By lines.
+- Commit as `mahdiesta <144266550+mahdiesta@users.noreply.github.com>` only. No AI attribution, no Co-Authored-By lines.
 - Never name the third-party "classic" input engine in anything user-facing (UI, README, setup output, commit
   messages, docs). Call it "the classic engine". Code keeps the paths it needs.
 - QA before saying something works: run the suites AND prove it live when it touches pictures/input. Report numbers.
@@ -68,7 +68,7 @@ tests\*.tests.ps1           run-all.ps1 runs them; input.tests must run on a mac
   - say so first), `-Live` the classic-engine portal test. Two-PC live tests: `tests\live`.
 - Install from a checkout: `powershell -ExecutionPolicy Bypass -File app\DeskView-Setup.ps1 -Source app -Role Server|Client`
   (`-SkipAdmin` skips firewall/driver; `-PairCode`, `-ServerAddress`, `-VirtualScreens N`, `-FFmpegZip <zip>`).
-- One-line install: `irm https://raw.githubusercontent.com/xl337x/DeskView/main/install.ps1 | iex` (options: see README).
+- One-line install: `irm https://raw.githubusercontent.com/mahdiesta/DeskView/main/install.ps1 | iex` (options: see README).
 - Logs: `%APPDATA%\DeskView\deskview.log` (every player restart reason, smart-screen decisions, manual changes);
   player/sender reports: `%TEMP%\deskview-ffplay-*.log`, `%TEMP%\deskview-ffmpeg-screen*.log`.
 - Live-test switches: env `DESKVIEW_QA_INPUT=1` (injected input counts as real), `DESKVIEW_NOMEDIA=1` (no video),
