@@ -43,7 +43,7 @@ $rulesWanted = @(
 # FFmpeg: one pinned build (screen capture, SRT, GPU encoders, player), checked by its SHA256.
 $ffName = 'ffmpeg-n9.0.2-57-gd838f9f9ae-win64-gpl-shared-9.0.zip'
 $ffSha256 = 'f4e068477787394da18a44b27d3e2cb19e05b21495b836a4fd5a31958b608932'
-$ffUrls = @("https://github.com/xl337x/DeskView/releases/download/deps-ffmpeg-9.0/$ffName",
+$ffUrls = @("https://github.com/mahdiesta/DeskView/releases/download/deps-ffmpeg-9.0/$ffName",
             "https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-11-13-12-43/$ffName")
 # The optional classic engine's own names (installed only with -ClassicEngine).
 $engineGuiExe = 'C:\Program Files\Deskflow\deskflow.exe'; $engineWingetId = 'Deskflow.Deskflow'
